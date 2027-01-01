@@ -1,6 +1,6 @@
 module github.com/lunarxlark/openai-cli
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/k0kubun/pp v3.0.1+incompatible
@@ -25,5 +25,5 @@ require (
 	github.com/xrash/smetrics v0.0.0-20201216005158-039620a65673 // indirect
 	golang.org/x/sys v0.1.0 // indirect
 	golang.org/x/term v0.1.0 // indirect
-	golang.org/x/text v0.4.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
